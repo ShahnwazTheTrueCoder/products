@@ -1,7 +1,10 @@
 const express = require('express');
+const cors = require('cors');
 const productRoutes = require('./src/routes/productRoutes');
 
 const app = express();
+
+app.use(cors());
 
 // Middleware to parse JSON bodies
 app.use(express.json());
